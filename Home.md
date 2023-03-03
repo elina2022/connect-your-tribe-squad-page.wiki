@@ -1,11 +1,3 @@
-**Navigeer hieronder door de Wiki van dit project.**
+Binnen dit project heb ik niet specifiek gelet op de dev-lifecycle maar onbewust voer ik wel elke fase uit. Ik heb de eerste 4 stappen eigenlijk best vaak herhaalt. In de eerste fase heb ik de serverside opgezet. Eerst heb ik de basics van node en express doorgenomen zodat ik beter begrijp hoe ik bepaalde dingen moet bereiken. Toen dat duidelijker was ben ik gaan bouwen en testen tegelijk, dit was allemaal nog erg nieuw voor mij en constant testen of iets werkt erg hielp. Nadat dit allemaal werkte begon ik met het bouwen van de interface. Ik was van plan 3 paginas te maken, een homepage, een overzichtspagina en een detailspage. Voor elke pagina ben ik begonnen met analyseren. Ik heb bedacht welke content ik op die pagina wil en ben inspiratie gaan zoeken. Toen ben ik gaan nadenken over hoe ik de content kan plaatsen met behulp van mijn ontwerpinspiratie. Ik heb hier niet altijd een fysieke schets bij gemaakt maar ik had wel ongeveer een idee van wat ik wilde maken. Hierna ben ik gaan bouwen alweer met behulp van testen. Omdat ik het bouwen van een interface meer onder de knie had hoefde ik niet na elke lijn code te testen maar het hielp nogsteeds voor het bepalen van het design. Tijdens het bouwen heb ik soms weer mini analyseer en onwerpfases gedaan, dit was meestal in mn hoofd om een algemeen beeld te krijgen van hoe ik een specifiek element wilde weergeven.
 
-[Analyseren](https://github.com/elina2022/connect-your-tribe-squad-page/wiki/Analyseren)
-
-[Ontwerpen](https://github.com/elina2022/connect-your-tribe-squad-page/wiki/Ontwerpen)
-
-[Bouwen](https://github.com/elina2022/connect-your-tribe-squad-page/wiki/Bouwen)
-
-[Testen](https://github.com/elina2022/connect-your-tribe-squad-page/wiki/Testen)
-
-[Integreren](https://github.com/elina2022/connect-your-tribe-squad-page/wiki/Integreren)
+Hieronder nog een moodboard van designs die ik als inspiratie heb gebruikt.
