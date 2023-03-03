@@ -8,4 +8,5 @@ Voorbeeld van het renderen van de homepage
 
 Nadat dit allemaal werkte begon ik met het bouwen van de interface. Ik was van plan 3 paginas te maken, een homepage, een overzichtspagina en een detailspage. Voor elke pagina ben ik begonnen met analyseren. Ik heb bedacht welke content ik op die pagina wil en ben inspiratie gaan zoeken. Toen ben ik gaan nadenken over hoe ik de content kan plaatsen met behulp van mijn ontwerpinspiratie. Ik heb hier niet altijd een fysieke schets bij gemaakt maar ik had wel ongeveer een idee van wat ik wilde maken. Hierna ben ik gaan bouwen alweer met behulp van testen. Omdat ik het bouwen van een interface meer onder de knie had hoefde ik niet na elke lijn code te testen maar het hielp nogsteeds voor het bepalen van het design. Tijdens het bouwen heb ik soms weer mini analyseer en onwerpfases gedaan, dit was meestal in mn hoofd om een algemeen beeld te krijgen van hoe ik een specifiek element wilde weergeven.
 
-Hieronder nog een moodboard van designs die ik als inspiratie heb gebruikt.
+Hieronder nog een moodboard van een paar designs die ik als inspiratie heb gebruikt.
+![image](https://user-images.githubusercontent.com/112861148/222831608-a5bed0e1-972c-456c-b97a-9688fd4efbde.png)
