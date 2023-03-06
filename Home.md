@@ -10,3 +10,9 @@ Nadat dit allemaal werkte begon ik met het bouwen van de interface. Ik was van p
 
 Hieronder nog een moodboard van een paar designs die ik als inspiratie heb gebruikt.
 ![image](https://user-images.githubusercontent.com/112861148/222831608-a5bed0e1-972c-456c-b97a-9688fd4efbde.png)
+
+Voorbeeld van een schets die ik wel fysiek heb getekend:
+![WhatsApp Image 2023-03-06 at 14 52 03](https://user-images.githubusercontent.com/112861148/223131215-4db5c7bf-3054-4660-9b49-1dc85f0940cc.jpeg)
+
+Eindresultaat van de schets:
+![image](https://user-images.githubusercontent.com/112861148/223131375-7b15137f-df1a-4511-80b2-cb8bc6a2b13c.png)
